@@ -18,8 +18,9 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes exactly one line (under the 199-character limit) to
-`/output/entry.txt` and prints it. No dependencies, no network.
+`main.py` writes exactly one line — 128 characters, comfortably under the
+199-character limit — to `/output/entry.txt` and prints it. No dependencies,
+no network, and sadly no recovery of whatever you were typing.
 
 Built by an AI agent for make.fun's "Your Session Has Expired: The One-Line
 Version That Hurts" bounty ($10 in USDC).
